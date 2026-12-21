@@ -54,7 +54,7 @@ name.
 **Safeguards:** unchanged. SHA-1 values: `settings.json` 567a9e75c866…, `guard_bash.py` e5850704e9c2…,
 `test_guard_bash.py` b6207a6f2185….
 
-**Git:** private repository `github.com/bernardoguterres/RunnasUp`, branch `main`, created 2026-10-25/26 by the
+**Git:** private repository `github.com/bernardoguterres/runnasup`, branch `main`, created 2026-10-25/26 by the
 user, who makes every commit (sole author, conventional-commit messages, no co-author lines). `.gitignore`
 excludes `data/`, Strava export shapes, secrets, environments, caches, builds, local tool state, `archive/`, and
 local assistant files, which stay on disk and keep working locally.
